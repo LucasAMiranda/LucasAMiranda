@@ -1,6 +1,6 @@
 # Olá, eu sou o Lucas Byte! 👋
 
-### Full-Stack Developer | IT Professor | Mentor de Carreira | CEO @LSchool InfoTech
+### Full-Stack Developer | IT Professor | Mentor de Carreira | CEO da SOLUTION CONTROL ENTERPRISE
 
 Sou um entusiasta de tecnologia e educação focado em transformar linhas de código em soluções de alto impacto e conhecimento compartilhado. Como especialista no ecossistema **Python**, ajudo desenvolvedores e empresas a automatizarem processos e construírem softwares robustos.
 
