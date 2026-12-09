@@ -8,8 +8,8 @@ Sou um entusiasta de tecnologia e educação focado em transformar linhas de có
 
 ## 🚀 Sobre Mim
 
-- 🎓 **Formação:** Analista e Desenvolvedor de Sistemas com Pós-Graduação em Desenvolvimento Python.
-- 💼 **Empreendedorismo:** Fundador da **LSchool InfoTech**, focada em consultoria de TI e treinamentos de elite.
+- 🎓 **Formação:** Analista e Desenvolvedor de Sistemas com Pós-Graduação em Desenvolvimento Python e Perícia Cibernética.
+- 💼 **Empreendedorismo:** Fundador da **Lucas Byte Consulting**, focada em consultoria de TI e treinamentos de elite.
 - 👨‍🏫 **Educação:** Criador do **Clube Lucas Byte**, onde mentoro alunos com projetos reais (ERPs, CRMs e Sistemas de Gestão).
 - 📍 **Localização:** Maceió, AL - Brasil.
 
