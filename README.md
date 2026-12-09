@@ -37,6 +37,7 @@ Sou um entusiasta de tecnologia e educação focado em transformar linhas de có
 ---
 ## 🎯 Projetos em Destaque
 
+* **Solution Control Enterprise ERP gestão:** Sistema especializado para gestão empresarial com CRM E IA para controle.
 * **Nexus Jurídico Digital:** Sistema especializado para gestão jurídica e advocacia.
 * **Clube Lucas Byte:** Ecossistema de mentoria e aprendizado contínuo para programadores.
 * **SaaS para Clínicas:** Solução completa de gerenciamento para a área da saúde.
